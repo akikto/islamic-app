@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.akikto.islamicapp",
+      "sha256_cert_fingerprints":
+        ["D0:9A:FE:ED:F7:0D:A3:04:8E:98:63:40:62:74:03:2A:68:DC:F6:07:F5:33:68:E7:9D:AB:92:91:E8:BA:92:44"]
+    }
+  }
+]
